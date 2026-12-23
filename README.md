@@ -105,3 +105,4 @@ I chose **Riverpod (`flutter_riverpod`)** for state management because:
 - **Declarative routing**: Adopt `go_router` so deep links (e.g., `/customers/42`) work seamlessly on web and mobile.
 - **Connectivity listener**: Observe network recovery (`connectivity_plus`) to auto-refresh cached data when the device comes back online.
 - **Accessibility & Golden tests**: Add semantic labels for screen readers and golden tests verifying light/dark and mobile/tablet layouts.
+# demo
